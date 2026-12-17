@@ -6,6 +6,7 @@ import {
 // Same wordmark as fit-balance.co.il: "Fit" in ink, "Balance" in the accent color.
 const LOGO = 'Fit <span>Balance</span>';
 const WA_TEXT = encodeURIComponent('היי יהב, הגעתי מאתר ההמלצות');
+const BUILDER_WA_TEXT = encodeURIComponent('היי עוז, ראיתי את האתר של ההמלצות של יהב ואשמח לשמוע על בניית אתר');
 
 export const esc = (s) => String(s ?? '')
   .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -86,7 +87,7 @@ function footer() {
       <a href="${LINKS_PAGE}">כל הקישורים</a>
     </nav>
     <p class="footer-links"><a href="${href('privacy/')}">מדיניות פרטיות</a> · <a href="${href('accessibility/')}">הצהרת נגישות</a></p>
-    <p class="credit">האתר נבנה ע״י <a href="https://wa.me/${BUILDER_WHATSAPP}">עוז טרבלסי</a></p>
+    <p class="credit">האתר נבנה ע״י עוז טרבלסי · לבניית אתר, <a href="https://wa.me/${BUILDER_WHATSAPP}?text=${BUILDER_WA_TEXT}" target="_blank" rel="noopener">שלחו הודעה</a></p>
   </div>
 </footer>`;
 }
